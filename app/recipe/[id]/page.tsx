@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { getRecipe, recipes } from "../../data/recipes";
 
 export function generateStaticParams() {
@@ -16,17 +17,7 @@ export default async function RecipePage({
   const recipe = getRecipe(id);
 
   if (!recipe) {
-    return (
-      <main>
-        <Link href="/" className="back-link">
-          &larr; Back to all recipes
-        </Link>
-        <div className="empty-state">
-          <h1>Recipe not found</h1>
-          <p>We could not find a recipe with that ID.</p>
-        </div>
-      </main>
-    );
+    notFound();
   }
 
   return (

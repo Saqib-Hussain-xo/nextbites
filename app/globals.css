@@ -225,3 +225,30 @@ h1 {
   line-height: 1.55;
   color: var(--text-main);
 }
+
+.empty-state h1 {
+  margin-bottom: 0.75rem;
+}
+
+.empty-state p {
+  margin-bottom: 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
